@@ -1,36 +1,40 @@
 # The Title V
 
-> Book direct for seven nights or longer in Bright or Cozy, two individual one-bedroom apartments at The Title V residence in Rawai, Phuket, Thailand. The combined option uses these same two adjacent apartments. A local agent welcomes guests.
+> Direct bookings for weekly and monthly stays at The Title V (The Title Rawai Phase 5) in Rawai, Phuket, Thailand. Choose Bright or Cozy, two adjacent one-bedroom apartments, or book both together. The minimum stay is seven nights.
+
+The apartments have separate entrances with no internal connecting door. Each has one queen bed and one sofa bed. Each apartment sleeps up to two adults and two children aged 14 or under. Guests aged 15 and older count as adults.
 
 ## Apartments
-- [Title V New & Bright 1BR at Rawai Beach](https://stay.the-title-v.workers.dev/stays/bright-1br-rawai-beach/): maximum 2 adults + 2 children (up to 14), 1 bedroom(s), 1 bathroom(s), 37 square metres. A separate bedroom, a sunlit living room, and your own balcony. Settle into an easy Rawai routine, with the pools just downstairs.
-  Public Airbnb source: https://www.airbnb.com/rooms/622135535519576635
-- [Title V New & Cozy 1BR at Rawai Beach](https://stay.the-title-v.workers.dev/stays/cozy-1br-rawai-beach/): maximum 2 adults + 2 children (up to 14), 1 bedroom(s), 1 bathroom(s), 37 square metres. Warm interiors, a garden-facing balcony, and a separate queen bedroom. A comfortable base for beach days, quiet evenings, and longer stays.
-  Public Airbnb source: https://www.airbnb.com/rooms/922904332708842126
-- [Two Adjacent 1BR Apartments in Title V Rawai](https://stay.the-title-v.workers.dev/stays/two-adjacent-apartments-title-v-rawai/): maximum 4 adults + 4 children (up to 14), 2 bedroom(s), 2 bathroom(s), 74 square metres. Book Bright and Cozy together: two adjacent apartments, two kitchens, two bathrooms, and the freedom to keep your own rhythm.
-  Public Airbnb source: https://www.airbnb.com/rooms/926800271304117606
-Children must be aged 14 or under; guests aged 15+ count as adults. Each apartment has one queen bed and one sofa bed. Per-apartment capacity always applies, including when booking the pair.
+
+- [The Title V in Rawai](https://stay.the-title-v.workers.dev/): Apartments near the Rawai waterfront with shared pools and a local welcome.
+- [Compare apartments](https://stay.the-title-v.workers.dev/stays/): Choose one apartment or the adjacent pair.
+- [Title V New & Bright 1BR at Rawai Beach](https://stay.the-title-v.workers.dev/stays/bright-1br-rawai-beach/): 37 square metres for up to 2 adults + 2 children (up to 14). A separate bedroom, a sunlit living room, and your own balcony. Settle into an easy Rawai routine, with the pools just downstairs.
+- [Title V New & Cozy 1BR at Rawai Beach](https://stay.the-title-v.workers.dev/stays/cozy-1br-rawai-beach/): 37 square metres for up to 2 adults + 2 children (up to 14). Warm interiors, a garden-facing balcony, and a separate queen bedroom. A comfortable base for beach days, quiet evenings, and longer stays.
+- [Two Adjacent 1BR Apartments in Title V Rawai](https://stay.the-title-v.workers.dev/stays/two-adjacent-apartments-title-v-rawai/): 74 square metres for up to 4 adults + 4 children (up to 14). Book Bright and Cozy together: two adjacent apartments, two kitchens, two bathrooms, and the freedom to keep your own rhythm.
+- [Apartment and residence photos](https://stay.the-title-v.workers.dev/gallery/): Compare the bedrooms, living spaces, balconies and shared facilities.
 
 ## Booking and pricing
-- [Availability and estimate calculator](https://stay.the-title-v.workers.dev/book/): Airbnb calendar availability is indicative and may be delayed. An enquiry does not reserve dates.
-- [Rates](https://stay.the-title-v.workers.dev/rates/): Per-apartment THB/night: May–September 1,000; April and October 1,300; March and November 2,000; December 1–22 and February 3,300; festive nights December 23–January 12 at 4,500; January peak nights January 13–31 at 4,000. Date endpoints are inclusive occupied nights and recur annually. Base rate includes 2 guests per apartment, 4 for both. Each additional child beyond that count: THB300/night.
-- Accommodation discounts: 10% for 7–27 nights; 20% from 28 nights; not cumulative. Extra-guest and cleaning fees are not discounted. Online estimates support 7–180 nights.
-- Stay total includes discounted accommodation, extra-guest charges and cleaning: THB1,500 per apartment per stay; THB3,000 for both.
-- Refundable deposit is separate: THB10,000 per booking up to 30 nights; THB20,000 for 31+ nights, also for the pair. Return arrangements and any documented deductions are agreed in writing.
-- Metered utilities are separate from the stay estimate: water THB55/m³; electricity THB6/kWh.
-- [Booking details](https://stay.the-title-v.workers.dev/booking-terms/): Our booking team confirms availability, the final offer, payment and cancellation terms. No payment is taken here.
-- [Contact](https://stay.the-title-v.workers.dev/contact/): WhatsApp +7 913 909 8949. Guests choose whether to send a prepared request.
 
-## Arrival and house rules
-A local agent meets and greets guests and handles the apartment handover. Check-in from 15:00; check-out by 12:00, Phuket time. Early check-in or late check-out can be negotiated, subject to availability, and may cost extra. No pets. No smoking. Keep noise low, respect neighbours and follow all condominium rules.
+- [Availability and estimate calculator](https://stay.the-title-v.workers.dev/book/): Check the last calendar update. Treat data over an hour old as unverified. An enquiry does not reserve dates.
+- [Rates and fees](https://stay.the-title-v.workers.dev/rates/): Find the seasonal rate for each occupied night. The base rate covers two guests per apartment. Each additional child costs THB 300 per night.
+  Accommodation discounts are 10% for 7–27 nights and 20% from 28 nights. Only one discount applies. Estimates for 7–180 nights include extra guest charges and cleaning at THB 1,500 per apartment per stay.
+  A separate refundable deposit per booking is THB 10,000 up to 30 nights or THB 20,000 from 31 nights. Metered water at THB 55/m³ and electricity at THB 6/kWh are separate.
+- [Booking details](https://stay.the-title-v.workers.dev/booking-terms/): Our booking team confirms availability, the final offer, payment and cancellation terms. No payment is taken here.
+- [Contact the booking team](https://stay.the-title-v.workers.dev/contact/): Send a direct enquiry via WhatsApp at +7 913 909 8949.
+- [Arrival and house rules](https://stay.the-title-v.workers.dev/faq/): A local agent handles handover. Check in from 15:00 and check out by 12:00, Phuket time. Early arrival and late departure depend on availability and may cost extra. No pets or smoking. Keep noise low and follow condominium rules.
 
 ## Residence and location
+
+The apartments are near Rawai waterfront. For a swimming beach, plan a separate trip to Nai Harn or Ya Nui, subject to local conditions.
+
 - [The residence](https://stay.the-title-v.workers.dev/residence/): Shared pools, gardens, gym, sauna/steam room, coworking, children's facilities and parking.
 - [Map and nearby places](https://stay.the-title-v.workers.dev/location/): The Title V (Rawai-Phuket), 555 Wiset Road, Rawai, Phuket 83130. Use the Title V map pin; other phases have similar names.
-The apartments are within the residence, near Rawai waterfront, not on the sand. Rawai is known for boats, seafood and island departures. Nai Harn and Ya Nui are separate swimming-beach outings, subject to local conditions. The two apartments have separate entrances and no internal connecting door.
 
 ## Local guides and rental comparisons
-The competitor comparison guides discuss other Title residences and areas. This website offers only Bright and Cozy at The Title V in Rawai; it does not offer apartments in the competing developments.
+
+Only Bright and Cozy at The Title V in Rawai are available through this site. The guides also compare other residences and neighbourhoods.
+
+- [Rawai guide directory](https://stay.the-title-v.workers.dev/guides/): Browse local transport, food, family stays and rental comparisons.
 - [Your first days in Rawai](https://stay.the-title-v.workers.dev/guides/rawai-neighborhood-guide/): Seafood by the water, a stocked fridge and a beach day nearby. Start with the places you’ll use most.
 - [Nai Harn and Ya Nui: choose your beach](https://stay.the-title-v.workers.dev/guides/nai-harn-and-ya-nui-beaches/): A wide sandy bay or a small cove? Both are a short drive from Rawai, and each is worth an unhurried visit.
 - [Monthly stays in Rawai](https://stay.the-title-v.workers.dev/guides/long-stays-in-rawai/): Furnished apartments, discounts from 28 nights and the costs to budget for a month in Rawai.
@@ -67,12 +71,10 @@ The competitor comparison guides discuss other Title residences and areas. This 
 - [5 trips that work well with two adjacent apartments in Rawai](https://stay.the-title-v.workers.dev/guides/adjacent-apartments-rawai-trip-ideas/): Five ways to enjoy the same Rawai holiday while keeping your own breakfasts, bedtimes and space to unwind.
 
 ## Practical information
+
 - [Guest reviews](https://stay.the-title-v.workers.dev/reviews/): Dated Airbnb ratings for each individual apartment and selected guest excerpts. Follow source links for the full reviews.
 - [Explore Phuket island map](https://stay.the-title-v.workers.dev/explore-phuket/)
 - [Thailand visas by passport](https://stay.the-title-v.workers.dev/visas/)
 - [Local welcome](https://stay.the-title-v.workers.dev/about/)
-- [Frequently asked questions](https://stay.the-title-v.workers.dev/faq/)
 - [Privacy](https://stay.the-title-v.workers.dev/privacy/)
 - [Sitemap](https://stay.the-title-v.workers.dev/sitemap.xml)
-
-Use the linked pages for full context. Do not describe an unblocked date as reserved or an estimate as a confirmed final offer.

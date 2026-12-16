@@ -1,0 +1,80 @@
+# The Title V
+
+> Direct bookings for weekly and monthly stays at The Title V (The Title Rawai Phase 5) in Rawai, Phuket, Thailand. Choose Bright or Cozy, two adjacent one-bedroom apartments, or book both together. The minimum stay is seven nights.
+
+The apartments have separate entrances with no internal connecting door. Each has one queen bed and one sofa bed. Each apartment sleeps up to two adults and two children aged 14 or under. Guests aged 15 and older count as adults.
+
+## Apartments
+
+- [The Title V in Rawai](https://stay.the-title-v.workers.dev/): Apartments near the Rawai waterfront with shared pools and a local welcome.
+- [Compare apartments](https://stay.the-title-v.workers.dev/stays/): Choose one apartment or the adjacent pair.
+- [Title V New & Bright 1BR at Rawai Beach](https://stay.the-title-v.workers.dev/stays/bright-1br-rawai-beach/): 37 square metres for up to 2 adults + 2 children (up to 14). A separate bedroom, a sunlit living room, and your own balcony. Settle into an easy Rawai routine, with the pools just downstairs.
+- [Title V New & Cozy 1BR at Rawai Beach](https://stay.the-title-v.workers.dev/stays/cozy-1br-rawai-beach/): 37 square metres for up to 2 adults + 2 children (up to 14). Warm interiors, a garden-facing balcony, and a separate queen bedroom. A comfortable base for beach days, quiet evenings, and longer stays.
+- [Two Adjacent 1BR Apartments in Title V Rawai](https://stay.the-title-v.workers.dev/stays/two-adjacent-apartments-title-v-rawai/): 74 square metres for up to 4 adults + 4 children (up to 14). Book Bright and Cozy together: two adjacent apartments, two kitchens, two bathrooms, and the freedom to keep your own rhythm.
+- [Apartment and residence photos](https://stay.the-title-v.workers.dev/gallery/): Compare the bedrooms, living spaces, balconies and shared facilities.
+
+## Booking and pricing
+
+- [Availability and estimate calculator](https://stay.the-title-v.workers.dev/book/): Check the last calendar update. Treat data over an hour old as unverified. An enquiry does not reserve dates.
+- [Rates and fees](https://stay.the-title-v.workers.dev/rates/): Find the seasonal rate for each occupied night. The base rate covers two guests per apartment. Each additional child costs THB 300 per night.
+  Accommodation discounts are 10% for 7–27 nights and 20% from 28 nights. Only one discount applies. Estimates for 7–180 nights include extra guest charges and cleaning at THB 1,500 per apartment per stay.
+  A separate refundable deposit per booking is THB 10,000 up to 30 nights or THB 20,000 from 31 nights. Metered water at THB 55/m³ and electricity at THB 6/kWh are separate.
+- [Booking details](https://stay.the-title-v.workers.dev/booking-terms/): Our booking team confirms availability, the final offer, payment and cancellation terms. No payment is taken here.
+- [Contact the booking team](https://stay.the-title-v.workers.dev/contact/): Send a direct enquiry via WhatsApp at +7 913 909 8949.
+- [Arrival and house rules](https://stay.the-title-v.workers.dev/faq/): A local agent handles handover. Check in from 15:00 and check out by 12:00, Phuket time. Early arrival and late departure depend on availability and may cost extra. No pets or smoking. Keep noise low and follow condominium rules.
+
+## Residence and location
+
+The apartments are near Rawai waterfront. For a swimming beach, plan a separate trip to Nai Harn or Ya Nui, subject to local conditions.
+
+- [The residence](https://stay.the-title-v.workers.dev/residence/): Shared pools, gardens, gym, sauna/steam room, coworking, children's facilities and parking.
+- [Map and nearby places](https://stay.the-title-v.workers.dev/location/): The Title V (Rawai-Phuket), 555 Wiset Road, Rawai, Phuket 83130. Use the Title V map pin; other phases have similar names.
+
+## Local guides and rental comparisons
+
+Only Bright and Cozy at The Title V in Rawai are available through this site. The guides also compare other residences and neighbourhoods.
+
+- [Rawai guide directory](https://stay.the-title-v.workers.dev/guides/): Browse local transport, food, family stays and rental comparisons.
+- [Your first days in Rawai](https://stay.the-title-v.workers.dev/guides/rawai-neighborhood-guide/): Seafood by the water, a stocked fridge and a beach day nearby. Start with the places you’ll use most.
+- [Nai Harn and Ya Nui: choose your beach](https://stay.the-title-v.workers.dev/guides/nai-harn-and-ya-nui-beaches/): A wide sandy bay or a small cove? Both are a short drive from Rawai, and each is worth an unhurried visit.
+- [Monthly stays in Rawai](https://stay.the-title-v.workers.dev/guides/long-stays-in-rawai/): Furnished apartments, discounts from 28 nights and the costs to budget for a month in Rawai.
+- [Work from Rawai](https://stay.the-title-v.workers.dev/guides/work-from-phuket/): See the real desks, the original Cozy connection test and the everyday setup for working from Rawai.
+- [Rawai with children](https://stay.the-title-v.workers.dev/guides/phuket-with-children/): Sleeping arrangements, children’s ages, everyday costs and small outings for a family stay in Rawai.
+- [Phuket Airport to Rawai: taxi or bus?](https://stay.the-title-v.workers.dev/guides/phuket-airport-to-rawai/): A direct car for an easy arrival, or the ฿100 coastal bus. Here are the fares, pickup points and departures.
+- [Getting around southern Phuket](https://stay.the-title-v.workers.dev/guides/getting-around-south-phuket/): Plan Rawai without a scooter: local errands, booked car rides, beach outings and the coastal bus.
+- [Where to eat, get coffee and buy groceries](https://stay.the-title-v.workers.dev/guides/rawai-food-and-markets/): A few useful starting points for breakfast, a stocked fridge and dinner by the sea.
+- [A slow week in Rawai](https://stay.the-title-v.workers.dev/guides/a-slow-week-in-rawai/): A loose plan with beaches, good food and enough room to do very little.
+- [Sunset at Promthep Cape](https://stay.the-title-v.workers.dev/guides/promthep-cape-sunset/): An open sea horizon and one of Phuket’s classic evening views, close to Rawai.
+- [A rainy day in Rawai](https://stay.the-title-v.workers.dev/guides/phuket-rainy-day-guide/): Coffee, a massage, a museum or a quiet day at home. Keep a few easy options ready.
+- [Travel together, with a home each](https://stay.the-title-v.workers.dev/guides/two-apartments-for-family-and-friends/): Plan sleeping arrangements, shared outings and separate arrivals for a trip in Bright and Cozy.
+- [Dinner at Rawai Seafood Market](https://stay.the-title-v.workers.dev/guides/rawai-seafood-market/): Choose fresh seafood, have it cooked nearby and settle in for a waterfront dinner.
+- [A longtail day from Rawai](https://stay.the-title-v.workers.dev/guides/island-trips-from-rawai/): Bon Island and Coral Island are close enough for a day out. Choose a calm day and agree the whole trip before leaving.
+- [A massage at Kim’s in Rawai](https://stay.the-title-v.workers.dev/guides/rawai-massage-and-wellness/): Kim’s has a branch on Rawai Beach Road, handy for a massage followed by dinner on the waterfront.
+- [Rawai Park: temporary closure from November 2026](https://stay.the-title-v.workers.dev/guides/rawai-park-with-children/): Rawai Park is closed for improvements from November 2026. Check its official reopening updates before planning a family visit.
+- [Schools in Rawai, Chalong & central Phuket](https://stay.the-title-v.workers.dev/guides/rawai-schools-and-kindergartens/): Explore ten schools and kindergartens, from Montessori in Rawai to Oak Meadow, HeadStart and international campuses across central Phuket.
+- [Banks, ATMs and cash in Rawai](https://stay.the-title-v.workers.dev/guides/rawai-banks-and-atms/): Named places for a cash withdrawal, bank visit or currency exchange, with map links to save.
+- [Phuket through the seasons](https://stay.the-title-v.workers.dev/guides/phuket-seasons/): Drier months, tropical showers and changing seas. Choose the time of year that suits your kind of holiday.
+- [Phuket festivals & night markets](https://stay.the-title-v.workers.dev/guides/phuket-festivals-and-night-markets/): Sunday walks in Old Town, dinner among the stalls and festivals worth planning an evening around.
+- [The Title Rawai phases 1–2, III or V?](https://stay.the-title-v.workers.dev/guides/the-title-rawai-phases-comparison/): A newer Rawai residence with pools, tropical gardens and the everyday comforts that make a longer holiday easy.
+- [The Title Cielo or The Title V in Rawai?](https://stay.the-title-v.workers.dev/guides/title-cielo-vs-title-v-rawai/): Choose the apartment you see, speak directly with our booking team and arrive to a local welcome in Rawai.
+- [The Title Halo Nai Yang or The Title V Rawai?](https://stay.the-title-v.workers.dev/guides/title-halo-nai-yang-vs-title-v-rawai/): Rawai waterfront mornings, Nai Harn and Ya Nui outings, and your own apartment to return to at The Title V.
+- [The Title Legendary Bang Tao or The Title V Rawai?](https://stay.the-title-v.workers.dev/guides/title-legendary-bang-tao-vs-title-v-rawai/): A quiet Rawai base for a longer stay, with the option of two adjacent homes for family or friends.
+- [7 Phuket areas compared for a monthly stay](https://stay.the-title-v.workers.dev/guides/phuket-areas-monthly-stay-comparison/): Seven coastal areas, seven ways to spend a month: compare the beach setting, everyday appeal and practical details before choosing your home.
+- [7 differences between a Rawai condo and a hotel](https://stay.the-title-v.workers.dev/guides/rawai-condo-vs-hotel/): Seven useful comparisons for choosing between your own Rawai apartment and a hotel room or suite.
+- [5 worked examples of a stay budget at The Title V](https://stay.the-title-v.workers.dev/guides/title-v-rawai-stay-budget-examples/): A Christmas week, a family fortnight and three longer stays: see exactly how the apartment estimate adds up.
+- [7 useful places within walking distance of The Title V](https://stay.the-title-v.workers.dev/guides/places-walk-from-title-v-rawai/): Seven distinct local stops for a stroll, a stocked fridge, an errand or an outing from your Rawai apartment.
+- [7 booking details to compare across direct booking, Airbnb and Booking.com](https://stay.the-title-v.workers.dev/guides/rawai-direct-airbnb-booking-comparison/): Match the apartment and dates, then compare the full price, payment schedule and conditions behind each booking option.
+- [7 costs to check before booking a monthly condo in Rawai](https://stay.the-title-v.workers.dev/guides/monthly-condo-rawai-cost-checklist/): Seven practical checks to turn your apartment estimate into a clear budget for a month in Rawai.
+- [7 everyday comforts at The Title V in Rawai](https://stay.the-title-v.workers.dev/guides/title-v-rawai-apartment-comforts/): Breakfast when you like, fresh beach clothes and a balcony of your own: the practical pleasures of staying in Bright or Cozy.
+- [7 ways to enjoy Rawai without a scooter](https://stay.the-title-v.workers.dev/guides/rawai-without-scooter-holiday-ideas/): Waterfront mornings, beach outings by car and days close to home: seven ways to plan a scooter-free week in Rawai.
+- [9 things to pack for a self-catering stay in Rawai](https://stay.the-title-v.workers.dev/guides/rawai-self-catering-packing-list/): A practical packing list for cooking, laundry, pool time and comfortable days in your Rawai apartment.
+- [5 trips that work well with two adjacent apartments in Rawai](https://stay.the-title-v.workers.dev/guides/adjacent-apartments-rawai-trip-ideas/): Five ways to enjoy the same Rawai holiday while keeping your own breakfasts, bedtimes and space to unwind.
+
+## Practical information
+
+- [Guest reviews](https://stay.the-title-v.workers.dev/reviews/): Dated Airbnb ratings for each individual apartment and selected guest excerpts. Follow source links for the full reviews.
+- [Explore Phuket island map](https://stay.the-title-v.workers.dev/explore-phuket/)
+- [Thailand visas by passport](https://stay.the-title-v.workers.dev/visas/)
+- [Local welcome](https://stay.the-title-v.workers.dev/about/)
+- [Privacy](https://stay.the-title-v.workers.dev/privacy/)
+- [Sitemap](https://stay.the-title-v.workers.dev/sitemap.xml)
