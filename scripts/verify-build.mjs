@@ -92,5 +92,11 @@ const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => mat
 const expectedUrls = pages.map(path => new URL('/' + relative(root, path).replace(/index\.html$/, ''), origins.canonical).href).sort();
 assert.deepEqual(sitemapUrls, expectedUrls, 'Sitemap must contain every preferred canonical URL exactly once');
 assert.match(await readFile(join(root, 'robots.txt'), 'utf8'), /Sitemap:/);
-assert.match(await readFile(join(root, 'llms.txt'), 'utf8'), /Title V New & Bright/);
+const guide = await readFile(join(root, 'llms.txt'), 'utf8');
+assert.match(guide, /^# The Title V\n\n> /);
+assert.match(guide, /Title V New & Bright/);
+assert.equal(await readFile(join(root, 'llm.txt'), 'utf8'), guide, 'Discovery files must match');
+const guideLinks = [...guide.matchAll(/^- \[[^\]]+\]\(([^)]+)\)/gm)].map(match => match[1]);
+assert.deepEqual(guideLinks.sort(), [...sitemapUrls, new URL('/sitemap.xml', origins.canonical).href].sort(),
+  'Discovery guide must link to each canonical page and the sitemap exactly once');
 console.log(`Verified ${pages.length} unique indexable pages, ${links} internal links/assets, ${imageCount} images, three calendar snapshots, static-only output, structured data, sitemap, permanent footer marker, hostname-guarded analytics and ${structureOnly ? 'calendar-data checks' : 'public-bundle privacy'}.`);
