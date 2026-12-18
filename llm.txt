@@ -37,7 +37,7 @@ Only Bright and Cozy at The Title V in Rawai are available through this site. Th
 - [Rawai guide directory](https://stay.the-title-v.workers.dev/guides/): Browse local transport, food, family stays and rental comparisons.
 - [Your first days in Rawai](https://stay.the-title-v.workers.dev/guides/rawai-neighborhood-guide/): Seafood by the water, a stocked fridge and a beach day nearby. Start with the places you’ll use most.
 - [Nai Harn and Ya Nui: choose your beach](https://stay.the-title-v.workers.dev/guides/nai-harn-and-ya-nui-beaches/): A wide sandy bay or a small cove? Both are a short drive from Rawai, and each is worth an unhurried visit.
-- [Monthly stays in Rawai](https://stay.the-title-v.workers.dev/guides/long-stays-in-rawai/): Furnished apartments, discounts from 28 nights and the costs to budget for a month in Rawai.
+- [Monthly stays in Rawai](https://stay.the-title-v.workers.dev/guides/long-stays-in-rawai/): Compare two furnished apartments, see 28- and 31-night price examples and check your own dates.
 - [Work from Rawai](https://stay.the-title-v.workers.dev/guides/work-from-phuket/): See the real desks, the original Cozy connection test and the everyday setup for working from Rawai.
 - [Rawai with children](https://stay.the-title-v.workers.dev/guides/phuket-with-children/): Sleeping arrangements, children’s ages, everyday costs and small outings for a family stay in Rawai.
 - [Phuket Airport to Rawai: taxi or bus?](https://stay.the-title-v.workers.dev/guides/phuket-airport-to-rawai/): A direct car for an easy arrival, or the ฿100 coastal bus. Here are the fares, pickup points and departures.
@@ -69,6 +69,12 @@ Only Bright and Cozy at The Title V in Rawai are available through this site. Th
 - [7 ways to enjoy Rawai without a scooter](https://stay.the-title-v.workers.dev/guides/rawai-without-scooter-holiday-ideas/): Waterfront mornings, beach outings by car and days close to home: seven ways to plan a scooter-free week in Rawai.
 - [9 things to pack for a self-catering stay in Rawai](https://stay.the-title-v.workers.dev/guides/rawai-self-catering-packing-list/): A practical packing list for cooking, laundry, pool time and comfortable days in your Rawai apartment.
 - [5 trips that work well with two adjacent apartments in Rawai](https://stay.the-title-v.workers.dev/guides/adjacent-apartments-rawai-trip-ideas/): Five ways to enjoy the same Rawai holiday while keeping your own breakfasts, bedtimes and space to unwind.
+
+## На русском языке
+
+- [Апартаменты в Раваи, Пхукет](https://stay.the-title-v.workers.dev/ru/)
+- [Сравнить квартиры Bright и Cozy](https://stay.the-title-v.workers.dev/ru/stays/)
+- [Аренда на месяц](https://stay.the-title-v.workers.dev/ru/guides/long-stays-in-rawai/)
 
 ## Practical information
 
