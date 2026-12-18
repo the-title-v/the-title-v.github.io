@@ -34,3 +34,17 @@ export const faqs = [
   { question: 'Can we swim at Rawai Beach?', answer: 'Rawai is best for waterfront walks, seafood and island boats. Head to Nai Harn or Ya Nui for a beach day, and follow the swimming flags.' },
   { question: 'How fast is the Wi-Fi?', answer: 'Both apartments have 100 Mbps internet, a desk and Ethernet. The original Cozy speed test shows 97.7 Mbps download. Ask for a fresh test if you need it for work.' },
 ];
+
+const rentalChoices = {
+  Bright: 'апартаменты Bright',
+  Cozy: 'апартаменты Cozy',
+  both: 'две соседние квартиры Bright и Cozy',
+  monthly: 'квартиру на месяц',
+};
+
+export function russianEnquiryUrl(choice?: keyof typeof rentalChoices): string {
+  const stay = choice ? rentalChoices[choice] : 'апартаменты';
+  const url = new URL(whatsappUrl);
+  url.searchParams.set('text', `Здравствуйте! Хотим снять ${stay} в The Title V в районе Раваи. Подскажите, пожалуйста, свободные даты и стоимость.`);
+  return url.href;
+}

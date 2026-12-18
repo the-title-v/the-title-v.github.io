@@ -2,6 +2,7 @@ import { readFile, readdir, stat } from 'node:fs/promises';
 import { resolve, join, relative } from 'node:path';
 import assert from 'node:assert/strict';
 import { createPrivateIdentityCheck } from './lib/private-identity.mjs';
+import { languagePair } from '../src/lib/routes.ts';
 import { selectWebAnalytics } from '../src/lib/web-analytics.ts';
 import { verifyWebAnalyticsHtml } from './lib/web-analytics.mjs';
 
@@ -42,6 +43,19 @@ for (const path of pages) {
   assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, `One H1 required: ${path}`);
   const route = '/' + relative(root, path).replace(/index\.html$/, '');
   const expectedCanonical = new URL(route, origins.canonical).href;
+  const pair = languagePair(route);
+  const language = route.startsWith('/ru/') ? 'ru' : 'en';
+  assert.equal(html.match(/<html\s+lang="([^"]+)"/)?.[1], language, `Incorrect page language: ${path}`);
+  const alternates = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)]
+    .map(([, lang, href]) => [lang, href]).sort();
+  const expectedAlternates = pair ? Object.entries({ ...pair, 'x-default': pair.en })
+    .map(([lang, href]) => [lang, new URL(href, origins.canonical).href]).sort() : [];
+  assert.deepEqual(alternates, expectedAlternates, `Incorrect alternate language URLs: ${path}`);
+  if (pair) {
+    for (const target of [pair.en, pair.ru]) {
+      assert(files.includes(join(root, target, 'index.html')), `Missing translation for ${route}: ${target}`);
+    }
+  }
   assert.equal(html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/)?.[1], expectedCanonical, `Incorrect canonical: ${path}`);
   assert.equal(html.match(/<meta\s+property="og:url"\s+content="([^"]+)"/)?.[1], expectedCanonical, `Incorrect social URL: ${path}`);
   assert.match(html, /property="og:image"/, `Missing social image: ${path}`);

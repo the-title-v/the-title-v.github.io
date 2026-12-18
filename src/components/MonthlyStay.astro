@@ -1,0 +1,115 @@
+---
+import type { Guide } from '../data/guides';
+import { bookingExampleLink, monthlyExamples } from '../data/monthly-stays';
+import type { Property } from '../data/properties';
+import { formatTHB } from '../lib/booking';
+import { PRICING_POLICY as policy } from '../lib/pricing';
+import Icon from './Icon.astro';
+
+interface Props { guide: Guide; apartments: { property: Property; label: string }[] }
+const { guide, apartments } = Astro.props;
+const dates = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const examples = monthlyExamples.map(quote => {
+  const apartment = apartments.find(item => item.property.slug === quote.propertyId);
+  if (!apartment) throw new Error('The monthly example needs a matching apartment.');
+  const { property, label } = apartment;
+  return {
+    quote, photo: property.hero, name: label,
+    stayLink: `/stays/${property.slug}/`,
+    dateRange: dates.formatRange(new Date(quote.checkIn), new Date(quote.checkOut)),
+  };
+});
+---
+
+<section class="container section" id="monthly-prices" aria-labelledby="monthly-heading">
+  <div class="monthly-intro">
+    <p class="eyebrow">MONTHLY PRICES FOR TWO ADULTS</p>
+    <h2 id="monthly-heading">What does a month <em>cost?</em></h2>
+    <p>Bright and Cozy have the same nightly rates. March costs less than February because the seasonal rate drops. These estimates include cleaning. Availability depends on your dates.</p>
+  </div>
+  <div class="property-grid">
+    {examples.map(({ quote, name, photo, stayLink, dateRange }) => (
+      <article data-reveal>
+        <a class="property-photo" href={stayLink} aria-label={`See inside ${name}`}>
+          <img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy"/>
+        </a>
+        <h3>{quote.nights} nights in <em>{name}</em></h3>
+        <p class="dates">{dateRange}</p>
+        <dl>
+          <div><dt>{quote.nights} nights × {formatTHB(quote.nightly[0].rate)}</dt><dd>{formatTHB(quote.baseTotal)}</dd></div>
+          <div><dt>Monthly discount ({quote.discountRate * 100}%)</dt><dd>−{formatTHB(quote.discountTotal)}</dd></div>
+          <div><dt>Cleaning</dt><dd>{formatTHB(quote.cleaningTotal)}</dd></div>
+          <div class="estimate"><dt>Stay estimate</dt><dd>{formatTHB(quote.total)}</dd></div>
+          <div><dt>Refundable deposit, separate</dt><dd>{formatTHB(quote.refundableDeposit)}</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="button" href={bookingExampleLink(quote)}>Check dates for {name} <Icon name="arrow" size={16}/></a>
+          <a class="text-link" href={stayLink}>Inside {name} <Icon name="arrow" size={15}/></a>
+        </div>
+      </article>
+    ))}
+  </div>
+  <div class="extras">
+    <h3>What’s separate?</h3>
+    <p>You pay for metered electricity at {formatTHB(policy.electricityPerKwh)}/kWh and water at {formatTHB(policy.waterPerCubicMeter)}/m³.
+      The refundable deposit is {formatTHB(policy.shortStayDeposit)} for up to {policy.longStayDepositMinNights - 1} nights and {formatTHB(policy.longStayDeposit)} from {policy.longStayDepositMinNights} nights.
+      It applies once per booking, even for both apartments.</p>
+  </div>
+</section>
+
+<section class="monthly-details" aria-labelledby="monthly-details-heading">
+  <div class="container section">
+    <div class="booking">
+      <p class="eyebrow">DIRECT BOOKING</p>
+      <h2 id="monthly-details-heading">Plan your <em>stay.</em></h2>
+      <p>Choose your dates and guests, then send your enquiry on WhatsApp. Our booking team confirms availability, price, payment and cancellation terms in writing before you pay. An enquiry doesn’t reserve dates.</p>
+      <a class="button" href="/book/">Check my dates <Icon name="arrow" size={17}/></a>
+    </div>
+    <div class="faq-list">
+      {guide.sections.map((section, index) => (
+        <details id={`part-${index}`} open={index === 0}>
+          <summary>{section.heading}</summary>
+          {section.paragraphs.map(text => <p>{text}</p>)}
+          <div class="actions">
+            {section.links?.map(({ title, url }) => <a class="text-link" href={url}>{title} <Icon name="arrow" size={14}/></a>)}
+          </div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .monthly-intro { max-width: 670px; margin-bottom: 36px; }
+  h2 { margin-bottom: 20px; text-wrap: balance; }
+  p:not(.eyebrow), dl { color: var(--muted); }
+  .property-photo { aspect-ratio: 1.6; }
+  article h3 { font-size: clamp(34px, 3.2vw, 45px); margin: 24px 0 8px; }
+  .dates { font-size: 1.05rem; }
+  dl { font-variant-numeric: tabular-nums; margin: 18px 0; }
+  dl div { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; padding: 6px 0; }
+  dd { margin: 0; font-weight: 500; color: var(--forest); }
+  .estimate { border-top: 1px solid var(--line); margin-top: 10px; color: var(--forest); font-size: 1.125rem; font-weight: 500; }
+  .estimate dd { font-size: 1.6rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+  .actions .button { gap: 16px; padding-inline: 18px; }
+  .text-link { gap: 10px; }
+  .extras, .monthly-details .container { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 24px 7%; }
+  .extras { border-top: 1px solid var(--line); margin-top: 44px; padding-top: 32px; }
+  .extras > * { margin: 0; }
+  .monthly-details { background: var(--sage); }
+  .booking { align-self: start; position: sticky; top: 125px; }
+  .booking .button, .faq-list .actions { margin-top: 12px; }
+  .faq-list details { border-color: #cbd5c6; }
+  .faq-list details:first-child { padding-top: 0; }
+  @media (max-width: 800px) {
+    .monthly-details .container, .extras { grid-template-columns: minmax(0, 1fr); }
+    .extras { gap: 12px; }
+    .booking { position: static; margin-bottom: 20px; }
+  }
+  @media (max-width: 720px) {
+    .property-grid { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+    .actions .button { font-size: .9375rem; }
+  }
+  @media (max-height: 620px) { .booking { position: static; } }
+</style>

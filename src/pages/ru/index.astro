@@ -1,0 +1,120 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import { residenceLocation } from '../../data/location';
+import { images } from '../../data/properties';
+import { russianApartments } from '../../data/russian-stays';
+import { russianEnquiryUrl } from '../../data/site';
+import { PRICING_POLICY as policy } from '../../lib/pricing';
+const { poolCourtyard, rawai } = images;
+---
+<Layout
+  title="Апартаменты The Title V в Раваи"
+  seoTitle="Аренда апартаментов в Раваи, Пхукет | The Title V"
+  description="Снимите квартиру в The Title V у набережной Раваи на Пхукете. Отдельная спальня, кухня, балкон и общие бассейны. Аренда напрямую от 7 ночей."
+  image={poolCourtyard.src}
+>
+  <section class="home-hero">
+    <img class="hero-image" src={poolCourtyard.src} width={poolCourtyard.width} height={poolCourtyard.height} alt="Бассейн и шезлонги во дворе жилого комплекса The Title V в Раваи" fetchpriority="high" />
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow"><span class="tiny-line"></span>ПХУКЕТ · АРЕНДА НАПРЯМУЮ</p>
+      <h1>Апартаменты <br />The Title V <em>в Раваи</em></h1>
+      <p>Снимите квартиру у набережной на неделю или дольше. В каждой квартире есть отдельная спальня, кухня и балкон с видом на зелень.</p>
+      <div class="home-detail-links">
+        <a class="button button-light" href="/ru/stays/">Сравнить квартиры <Icon name="right" size={19}/></a>
+        <a class="hero-link" href={russianEnquiryUrl()} target="_blank" rel="noopener noreferrer">Уточнить даты в WhatsApp <Icon size={18}/></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stay-invitation container">
+    <p>
+      <strong>Скидка на проживание</strong>
+      <span>На {policy.weeklyMinNights}–{policy.monthlyMinNights - 1} ночей — {policy.weeklyDiscountRate * 100} %, от {policy.monthlyMinNights} ночей — {policy.monthlyDiscountRate * 100} %.</span>
+    </p>
+    <a class="text-link" href="/ru/guides/long-stays-in-rawai/">Сколько стоит месяц в Раваи <Icon size={18}/></a>
+  </div>
+
+  <section class="container section">
+    <div class="section-heading" data-reveal>
+      <div><p class="eyebrow">BRIGHT И COZY</p><h2>Две квартиры <em>по соседству</em></h2></div>
+      <p>В каждой могут остановиться двое взрослых и двое детей до {policy.childMaxAge} лет включительно. Если едете двумя семьями, можно снять обе квартиры сразу.</p>
+    </div>
+    <div class="property-grid">
+      {russianApartments.map(({ name, property, livingAlt }) => (
+        <a class="apartment" href={`/ru/stays/#${name.toLowerCase()}`}>
+          <span class="property-photo"><img src={property.hero.src} width={property.hero.width} height={property.hero.height} alt={livingAlt} loading="lazy" /></span>
+          <span class="photo-caption"><span>{name}</span>{property.areaSqm} м² · 1 спальня <Icon size={21}/></span>
+        </a>
+      ))}
+    </div>
+    <a class="together-strip" href="/ru/stays/#both">
+      <span><Icon name="home"/> Для двух семей или компании друзей</span>
+      <span>Как снять обе квартиры <Icon size={18}/></span>
+    </a>
+  </section>
+
+  <section class="slow-section">
+    <div class="slow-image"><img src={rawai.src} width={rawai.width} height={rawai.height} alt="Тайские лодки у берега Раваи на юге Пхукета" loading="lazy" /></div>
+    <div class="slow-copy" data-reveal>
+      <p class="eyebrow">ЮГ ПХУКЕТА</p>
+      <h2>От дома <em>до моря</em></h2>
+      <p>До берега Раваи около 200 метров. Вдоль набережной стоят лодки, а у пирса продают свежие морепродукты. Для купания обычно ездят на пляжи Най Харн или Януй.</p>
+      <div class="small-feature">
+        <Icon name="pool" size={26}/>
+        <div><h3>Во дворе The Title V</h3><p>В саду несколько общих бассейнов, в том числе детский. В комплексе есть тренажёрный зал, сауна и коворкинг.</p></div>
+      </div>
+      <div class="small-feature">
+        <Icon name="pin" size={26}/>
+        <div><h3>Как найти наш комплекс</h3><p>В Раваи несколько комплексов с похожими названиями. Наш — The Title Rawai Phase 5 по адресу 555 Wiset Road, Rawai.</p></div>
+      </div>
+      <a class="text-link" href={residenceLocation.mapsUrl} target="_blank" rel="noopener noreferrer">Открыть в Google Картах <Icon size={18}/></a>
+    </div>
+  </section>
+
+  <section class="container section direct-section">
+    <div>
+      <p class="eyebrow">БРОНИРОВАНИЕ НАПРЯМУЮ</p>
+      <h2>Как снять квартиру <em>в Раваи</em></h2>
+      <a class="text-link" href="/book/" hreflang="en">Календарь и цены (на английском) <Icon size={17}/></a>
+    </div>
+    <div class="direct-benefits">
+      <div><span>01</span><h3>Напишите нам в WhatsApp</h3><p>Добавьте в готовый текст даты заезда и выезда, число взрослых и возраст детей.</p></div>
+      <div><span>02</span><h3>Согласуйте условия</h3><p>До оплаты мы письменно подтвердим свободные даты, цену, порядок оплаты и условия отмены. Сам запрос не закрепляет за вами даты.</p></div>
+      <div><span>03</span><h3>Сообщите время приезда</h3><p>Наш представитель встретит вас и передаст ключи. Заезд с 15:00, выезд до 12:00 по времени Пхукета.</p></div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .home-hero { min-height: clamp(510px, calc(90svh - var(--header-height, 98px)), 710px); align-content: center; background: var(--forest); }
+  .hero-image { object-position: 53% 82%; }
+  .hero-shade { background: linear-gradient(90deg, rgba(10,29,22,.84), rgba(10,29,22,.65) 40%, rgba(10,29,22,.08) 90%); }
+  .hero-content { padding-block: 58px; }
+  .hero-content h1 { font-size: clamp(42px, 6.6vw, 96px); line-height: 1.03; }
+  .hero-content > p:not(.eyebrow) { max-width: 445px; font-size: 1.06rem; }
+  .home-detail-links { align-items: center; column-gap: 30px; }
+  .section-heading > p { max-width: 445px; color: var(--muted); margin: 0; }
+  .photo-caption { display: flex; gap: 15px; align-items: center; padding-top: 16px; font-size: .938rem; }
+  .photo-caption > span { margin-right: auto; font: 400 2.5rem/1.1 var(--serif); }
+  .small-feature h3 { line-height: 1.4; }
+  @media (max-width: 950px) {
+    .hero-shade { background: linear-gradient(90deg, rgba(10,29,22,.83), rgba(10,29,22,.5)); }
+    .section-heading { align-items: start; flex-direction: column; gap: 14px; }
+    .section-heading > p { max-width: 640px; }
+    .direct-section { grid-template-columns: minmax(0, 1fr); }
+    .direct-benefits p { max-width: 560px; }
+  }
+  @media (max-width: 700px) {
+    .home-hero { min-height: 510px; }
+    .home-detail-links { align-items: start; flex-direction: column; row-gap: 12px; }
+    .hero-link { gap: 12px; }
+    .hero-content h1 { font-size: clamp(36px, 10.6vw, 61px); }
+    .hero-content > p:not(.eyebrow) { font-size: 1rem; }
+    .hero-content .eyebrow { letter-spacing: .12em; }
+    .stay-invitation { flex-direction: column; align-items: start; gap: 10px; }
+    .slow-section { grid-template-columns: minmax(0, 1fr); }
+    .slow-image { min-height: 0; height: 75vw; }
+  }
+</style>

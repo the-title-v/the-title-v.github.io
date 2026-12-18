@@ -1,0 +1,105 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Icon from '../../../components/Icon.astro';
+import RussianEstimates from '../../../components/RussianEstimates.astro';
+import { monthlyExamples } from '../../../data/monthly-stays';
+import { images } from '../../../data/properties';
+import { formatBaht } from '../../../data/russian-stays';
+import { russianEnquiryUrl } from '../../../data/site';
+import { PRICING_POLICY as policy } from '../../../lib/pricing';
+
+const { cozyBalcony, brightWorkspace } = images;
+const sampleUtilities = 100 * policy.electricityPerKwh + 5 * policy.waterPerCubicMeter;
+---
+<Layout
+  title="Квартира на месяц в Раваи"
+  seoTitle="Снять квартиру на месяц в Раваи, Пхукет | The Title V"
+  description="Аренда квартиры в Раваи на месяц со скидкой 20 % от 28 ночей. Сравните стоимость проживания в The Title V в феврале и марте, залог, уборку и счета за воду и свет."
+  image={cozyBalcony.src}
+>
+  <section class="container page-intro">
+    <div>
+      <nav class="breadcrumbs" aria-label="Путь по сайту"><a href="/ru/">Главная</a><span>/</span><span>Аренда на месяц</span></nav>
+      <p class="eyebrow">THE TITLE V · ПХУКЕТ</p>
+      <h1>Квартира на месяц <em>в Раваи</em></h1>
+      <p class="lede">Если вы снимаете Bright или Cozy на {policy.monthlyMinNights} ночей или дольше, скидка на проживание составит {policy.monthlyDiscountRate * 100} %. Заехать можно в любой день, когда квартира свободна на весь срок.</p>
+      <a class="button" href={russianEnquiryUrl('monthly')} target="_blank" rel="noopener noreferrer">Узнать цену в WhatsApp <Icon name="message" size={19}/></a>
+    </div>
+    <img src={cozyBalcony.src} width={cozyBalcony.width} height={cozyBalcony.height} alt="Столик на двоих и зелёные деревья за балконом квартиры Cozy в Раваи" fetchpriority="high" />
+  </section>
+
+  <section class="container content-section" id="prices">
+    <p class="eyebrow">ЦЕНЫ В ТАЙСКИХ БАТАХ</p>
+    <h2>Сколько стоит месяц на двоих</h2>
+    <p>У Bright и Cozy одинаковые тарифы. Цена зависит от сезона и числа ночей. Например, в феврале ночь стоит {formatBaht(monthlyExamples[0].nightly[0].rate)} до скидки, а в марте — {formatBaht(monthlyExamples[1].nightly[0].rate)}. День выезда в расчёт не входит.</p>
+    <p>Ниже два примера для планирования поездки. Свободны ли квартиры на эти даты, нужно уточнить отдельно.</p>
+    <RussianEstimates examples={monthlyExamples}/>
+    <p>Если вы планируете зимовку на Пхукете, сравните несколько дат заезда. Когда поездка приходится на два сезона, ночи в каждом из них оплачиваются по своему тарифу.</p>
+    <a class="text-link" href="/book/" hreflang="en">Рассчитать стоимость на свои даты (на английском) <Icon size={17}/></a>
+  </section>
+
+  <section class="journal-section content-section">
+    <div class="container costs">
+      <div>
+        <p class="eyebrow">ПОМИМО АРЕНДЫ</p>
+        <h2>Какие расходы <em>учесть</em></h2>
+      </div>
+      <div>
+        <h3>Уборка и проживание с детьми</h3>
+        <p>Уборка стоит {formatBaht(policy.cleaningPerApartment)} за квартиру независимо от срока аренды. В примерах выше она уже учтена. В базовую цену входит проживание двоих. За каждого ребёнка сверх этого числа нужно доплатить {formatBaht(policy.extraGuestNightlyRate)} за ночь. На уборку и доплату за детей скидка не действует.</p>
+        <h3>Вода и электричество</h3>
+        <p>Коммунальные услуги оплачиваются отдельно по счётчикам. Электричество стоит {formatBaht(policy.electricityPerKwh)} за кВт·ч, вода — {formatBaht(policy.waterPerCubicMeter)} за м³.</p>
+        <p>Например, при расходе 100 кВт·ч электричества и 5 м³ воды счёт составит {formatBaht(sampleUtilities)}. Точная сумма зависит от показаний счётчиков.</p>
+        <h3>Возвратный залог</h3>
+        <p>При аренде до {policy.longStayDepositMinNights - 1} ночей включительно залог составляет {formatBaht(policy.shortStayDeposit)}. Если вы остаётесь дольше, залог составит {formatBaht(policy.longStayDeposit)}. Его вносят отдельно за всё бронирование. Условия возврата согласуем заранее.</p>
+        <p>При бронировании на {policy.monthlyMinNights}–{policy.longStayDepositMinNights - 1} ночей вы уже получаете скидку {policy.monthlyDiscountRate * 100} %, а залог остаётся {formatBaht(policy.shortStayDeposit)}.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section daily" data-reveal>
+    <img src={brightWorkspace.src} width={brightWorkspace.width} height={brightWorkspace.height} alt="Рабочее место у окна в квартире Bright" loading="lazy" />
+    <div>
+      <p class="eyebrow">ЖИЗНЬ В РАВАИ</p>
+      <h2>Если вы работаете <em>удалённо</em></h2>
+      <p>В обеих квартирах есть письменный стол, Wi-Fi 100 Мбит/с и подключение по кабелю. Если вам важна скорость для видеозвонков, перед бронированием можно попросить свежий замер. В комплексе есть и общий коворкинг.</p>
+      <p>В каждой квартире своя кухня и стиральная машина. За продуктами можно дойти до супермаркета Tops в Mixxmall, за рыбой — до рынка у пирса Раваи.</p>
+      <a class="text-link" href="/ru/stays/">Сравнить квартиры и посмотреть фото <Icon size={17}/></a>
+    </div>
+  </section>
+  <section class="container content-section booking">
+    <div>
+      <h2>Как узнать цену на ваши даты</h2>
+      <p>Напишите, когда вы хотите приехать и уехать, сколько будет взрослых и какого возраста дети. Если даты можно сдвинуть, укажите, на сколько дней.</p>
+      <p>Запрос не резервирует квартиру. До оплаты мы письменно подтвердим даты, итоговую стоимость, порядок оплаты и условия отмены.</p>
+    </div>
+    <a class="button" href={russianEnquiryUrl('monthly')} target="_blank" rel="noopener noreferrer">Запросить расчёт в WhatsApp <Icon name="message" size={18}/></a>
+  </section>
+</Layout>
+
+<style>
+  .page-intro, .daily, .costs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 6vw, 90px); align-items: center; }
+  .page-intro { border-bottom: 1px solid var(--line); padding-block: clamp(40px, 4vw, 72px); }
+  .page-intro h1 { font-size: clamp(42px, 5.5vw, 77px); }
+  .page-intro img, .daily img { height: 100%; object-fit: cover; }
+  .page-intro img { animation: content-arrive .9s ease-out both; }
+  p:not(.eyebrow) { color: var(--muted); max-width: 780px; }
+  h1, h2 { text-wrap: balance; margin-bottom: 24px; }
+  h3 { margin-block: 32px 12px; }
+  h3:first-child { margin-top: 0; }
+  .costs { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); align-items: start; }
+  .costs > div:first-child { position: sticky; top: 132px; }
+  .booking { display: flex; justify-content: space-between; align-items: center; gap: 28px; border-top: 1px solid var(--line); }
+  .booking > div { max-width: 660px; }
+  @media (max-width: 950px) {
+    .booking { flex-direction: column; align-items: start; gap: 12px; }
+    .button { padding-inline: 16px; gap: 10px; }
+  }
+  @media (max-width: 800px) {
+    .page-intro, .daily, .costs { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    .page-intro h1 { font-size: clamp(42px, 11vw, 64px); }
+    .page-intro img, .daily img { height: auto; aspect-ratio: 1.4; }
+    .costs > div:first-child { position: static; }
+    .costs h2 { margin: 0; }
+  }
+</style>

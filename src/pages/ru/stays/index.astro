@@ -1,0 +1,132 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Icon from '../../../components/Icon.astro';
+import RussianEstimates from '../../../components/RussianEstimates.astro';
+import { apartmentPair, formatBaht, russianApartments } from '../../../data/russian-stays';
+import { russianEnquiryUrl } from '../../../data/site';
+import { calculateQuote, PRICING_POLICY as policy } from '../../../lib/pricing';
+
+const week = { checkIn: '2027-03-01', checkOut: '2027-03-08' };
+const weeklyExamples = [
+  calculateQuote({ ...week, propertyId: russianApartments[0].property.slug, adults: 2 }),
+  calculateQuote({ ...week, propertyId: apartmentPair.slug, adults: 4 }),
+];
+---
+<Layout
+  title="Квартиры Bright и Cozy в The Title V"
+  seoTitle="Квартиры в The Title V, Раваи | Фото и цены на неделю"
+  description="Сравните две соседние квартиры по 37 м² в The Title V на Пхукете. Фото спален и кухонь, размещение с детьми, цены на неделю за одну квартиру и за обе."
+  image={apartmentPair.hero.src}
+>
+  <section class="container page-intro">
+    <nav class="breadcrumbs" aria-label="Путь по сайту"><a href="/ru/">Главная</a><span>/</span><span>Квартиры</span></nav>
+    <p class="eyebrow">THE TITLE V · РАВАИ, ПХУКЕТ</p>
+    <h1>Квартиры <em>Bright и Cozy</em></h1>
+    <p class="lede">Bright и Cozy расположены по соседству на втором этаже дома с лифтом. В каждой квартире площадью 37 м² есть отдельная спальня. На одни и те же даты цена у них одинаковая.</p>
+    <div class="jump-links">
+      <a class="text-link" href="#week">Цена на неделю <Icon name="right" size={17}/></a>
+      <a class="text-link" href="#both">Обе квартиры вместе <Icon name="right" size={17}/></a>
+    </div>
+  </section>
+
+  <div class="container property-grid">
+    {russianApartments.map(({ name, property, livingAlt, detail, rooms }, i) => (
+      <article id={name.toLowerCase()}>
+        <a class="property-photo" href={property.hero.src} target="_blank" rel="noopener noreferrer">
+          <img src={property.hero.src} width={property.hero.width} height={property.hero.height} alt={livingAlt} fetchpriority={i === 0 ? 'high' : 'auto'} />
+        </a>
+        <div class="room-photos">
+          {rooms.map(({ image, alt }) => (
+            <a href={image.src} target="_blank" rel="noopener noreferrer">
+              <img src={image.src} width={image.width} height={image.height} alt={alt} loading="lazy" />
+            </a>
+          ))}
+        </div>
+        <h2>{name}</h2>
+        <p>{detail}</p>
+        <div class="apartment-links">
+          <a class="text-link" href={russianEnquiryUrl(name)} target="_blank" rel="noopener noreferrer">Узнать цену {name} в WhatsApp <Icon name="message" size={17}/></a>
+          <a href={`/stays/${property.slug}/#photos`} hreflang="en">Все фото {name} (на английском)</a>
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <section class="container section amenities" data-reveal>
+    <h2>Что есть в каждой квартире</h2>
+    <div class="guide-grid">
+      <div><h3>Спальня и гостиная</h3><p>В спальне двуспальная кровать (queen-size), в гостиной раскладной диван и Smart TV. В обеих комнатах есть кондиционеры.</p></div>
+      <div><h3>Кухня и техника</h3><p>Электрическая плита, холодильник, микроволновка, чайник и тостер. В квартире есть стиральная машина и свой балкон.</p></div>
+      <div><h3>Место для работы</h3><p>Письменный стол, Wi-Fi 100 Мбит/с и подключение по кабелю. В комплексе есть общий коворкинг, бассейны и тренажёрный зал.</p></div>
+    </div>
+  </section>
+
+  <section class="journal-section content-section" id="both">
+    <div class="container two-columns">
+      <div>
+        <p class="eyebrow">ДЛЯ ДВУХ СЕМЕЙ</p>
+        <h2>Снять обе квартиры</h2>
+        <p>У каждой свой вход, кухня и ванная комната. Внутренней двери между квартирами нет.</p>
+        <p>Отправьте один запрос на всех гостей. Для совместной брони обе квартиры должны быть свободны на весь срок.</p>
+        <a class="button" href={russianEnquiryUrl('both')} target="_blank" rel="noopener noreferrer">Уточнить даты в WhatsApp <Icon name="message" size={18}/></a>
+      </div>
+      <div>
+        <h3>Сколько гостей поместится?</h3>
+        <p>В каждой квартире — до двух взрослых и двух детей до {policy.childMaxAge} лет включительно. В двух квартирах — до четырёх взрослых и четырёх детей. С {policy.childMaxAge + 1} лет гость считается взрослым.</p>
+        <p>В стоимость каждой квартиры входит проживание двоих. За каждого ребёнка сверх этого числа доплата составит {formatBaht(policy.extraGuestNightlyRate)} за ночь. Укажите возраст детей в сообщении.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section" id="week">
+    <p class="eyebrow">АРЕНДА ОТ {policy.minNights} НОЧЕЙ</p>
+    <h2>Сколько стоит неделя в Раваи</h2>
+    <p>При аренде на {policy.weeklyMinNights}–{policy.monthlyMinNights - 1} ночей действует скидка {policy.weeklyDiscountRate * 100} % на проживание. На уборку и доплату за детей она не распространяется. Ниже два примера расчёта в тайских батах. Свободные даты нужно уточнить.</p>
+    <RussianEstimates examples={weeklyExamples}/>
+    <p>Электричество и вода оплачиваются отдельно по счётчикам — {formatBaht(policy.electricityPerKwh)} за кВт·ч и {formatBaht(policy.waterPerCubicMeter)} за м³. Возвратный залог взимается один раз за бронирование, даже если вы снимаете обе квартиры.</p>
+    <a class="text-link" href="/ru/guides/long-stays-in-rawai/">Скидка от {policy.monthlyMinNights} ночей и цены на месяц <Icon size={17}/></a>
+  </section>
+
+  <section class="container content-section practical">
+    <h2>Перед поездкой</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Как подтвердить бронирование?</summary>
+        <p>Проверьте <a href="/book/" hreflang="en">даты и стоимость в калькуляторе (на английском)</a> или напишите нам в WhatsApp. Запрос не резервирует даты. До оплаты мы письменно подтвердим наличие мест, итоговую цену, график платежей и условия отмены.</p>
+      </details>
+      <details>
+        <summary>Во сколько заезд и выезд?</summary>
+        <p>Заезд с 15:00, выезд до 12:00 по местному времени. Наш представитель встретит вас и передаст ключи. Ранний заезд и поздний выезд возможны по согласованию, иногда за дополнительную плату.</p>
+      </details>
+      <details>
+        <summary>Какие правила действуют в комплексе?</summary>
+        <p>Курить и привозить домашних животных нельзя. Пожалуйста, соблюдайте тишину и правила комплекса, в том числе часы работы бассейнов и спортивного зала.</p>
+      </details>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-intro h1 { font-size: clamp(40px, 6vw, 84px); text-wrap: balance; }
+  .jump-links, .apartment-links { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; }
+  article, .guide-grid > div, .two-columns > div { min-width: 0; }
+  article { display: flex; flex-direction: column; }
+  .property-photo { aspect-ratio: 1.45; }
+  .room-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 20px; }
+  .room-photos img { aspect-ratio: 1.35; object-fit: cover; }
+  .apartment-links { margin-top: auto; }
+  .apartment-links a:last-child { padding-block: 10px; font-size: .875rem; color: var(--muted); }
+  .apartment-links a:last-child:hover, .faq-list a { text-decoration: underline; text-underline-offset: 4px; }
+  h2, h3 { margin-bottom: 16px; text-wrap: balance; }
+  p:not(.eyebrow) { color: var(--muted); max-width: 750px; }
+  .amenities h2 { margin-bottom: 34px; }
+  .guide-grid > div { border-top: 1px solid var(--line); padding-top: 24px; }
+  .two-columns { grid-template-columns: 1fr 1fr; align-items: center; }
+  .practical { border-top: 1px solid var(--line); }
+  @media (max-width: 800px) {
+    .two-columns, .guide-grid { grid-template-columns: minmax(0, 1fr); }
+    .guide-grid { gap: 12px; }
+    .property-grid { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+    .button { gap: 10px; padding-inline: 16px; }
+  }
+</style>

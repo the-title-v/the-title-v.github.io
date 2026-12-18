@@ -2,37 +2,73 @@
 import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
 import PropertyCard from '../../components/PropertyCard.astro';
-import { properties } from '../../data/properties';
+import { images, properties } from '../../data/properties';
 ---
-<Layout title="Compare our one-bedroom apartments at The Title V" seoTitle="The Title V Apartments for Rent in Rawai, Phuket" description="Compare Bright, Cozy or both adjacent apartments at The Title V, Rawai. See real photos, kitchens, shared pools and stays from seven nights.">
-  <section class="page-intro container"><p class="eyebrow">COME IN. MAKE YOURSELF AT HOME.</p><h1>Compare our one-bedroom apartments at The Title V</h1><p class="lede">Two apartments, three booking options. Choose Bright, Cozy or both adjacent homes, each with a separate bedroom, kitchen and balcony.</p></section>
-  <section class="container content-section"><div class="property-grid">{properties.map((property, index) => <PropertyCard property={property} index={index}/>)}</div></section>
-  <section class="container content-section rich-copy" aria-labelledby="compare-heading">
-    <h2 id="compare-heading">Bright or Cozy?</h2>
-    <p>Both are 37 m² homes on the second floor with elevator access. Each has a queen bedroom, a sofa bed in the living room, a kitchen, a washing machine, a dedicated desk and a private balcony. Pools, gardens, the gym and coworking space are shared with the residence.</p>
-    <div class="apartment-comparison" tabindex="0" role="region" aria-label="Compare Bright and Cozy interiors">
-      <table>
-        <thead><tr><th scope="col">At home</th><th scope="col"><a href="/stays/bright-1br-rawai-beach/">Bright</a></th><th scope="col"><a href="/stays/cozy-1br-rawai-beach/">Cozy</a></th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Interiors</th><td>A cream sofa, warm wood and a light-filled living room.</td><td>A gray sofa, warm wood floors and curtains around the sliding bedroom partition.</td></tr>
-          <tr><th scope="row">Balcony</th><td>Two wooden chairs and a small table overlooking greenery.</td><td>A round table and two chairs facing the gardens.</td></tr>
-          <tr><th scope="row">Kitchen</th><td>Electric hob, refrigerator, microwave, kettle and toaster.</td><td>The same everyday kitchen equipment, plus an espresso machine.</td></tr>
-          <tr><th scope="row">Guest limit</th><td>2 adults and 2 children aged 14 or under.</td><td>2 adults and 2 children aged 14 or under.</td></tr>
-        </tbody>
-      </table>
+<Layout
+  title="One-bedroom apartments in Rawai, Phuket"
+  seoTitle="Holiday Apartments for Rent in Rawai, Phuket | The Title V"
+  description="Compare two one-bedroom condo rentals in Rawai, Phuket, with kitchens, private balconies and shared pools. Rent one or both for 7 nights or more."
+  image={images.pairedApartments.src}
+>
+  <section class="page-intro container">
+    <p class="eyebrow">THE TITLE V · NEAR RAWAI’S WATERFRONT</p>
+    <h1>One-bedroom apartments for rent in <em>Rawai, Phuket</em></h1>
+    <p class="lede">Rent Bright or Cozy for 7 nights or more. Each condo has its own kitchen, washing machine and garden-facing balcony, with shared pools downstairs. Travelling with family or friends? Book both and stay next door to each other.</p>
+    <div class="stay-links">
+      <a class="button" href="/book/">Check dates &amp; prices <Icon name="arrow" size={18}/></a>
+      <a class="text-link" href="/guides/long-stays-in-rawai/">Plan a monthly stay in Rawai <Icon name="arrow" size={16}/></a>
     </div>
-    <p>Guests aged 15 or older count as adults. Two guests are included in each apartment’s base rate; additional children cost ฿300 each per night. Stays start at seven nights.</p>
+  </section>
+  <section class="container property-grid" aria-label="Rent one apartment or both">
+    {properties.map((property, index) => <PropertyCard property={property} index={index}/>)}
+    <div class="rich-copy pair-details">
+      <h2>Two homes, booked together</h2>
+      <p>Bright and Cozy have separate entrances, kitchens and bathrooms. There’s no internal connecting door. Both apartments must be available for every night of your stay.</p>
+      <p>Together they sleep up to 4 adults and 4 children aged 14 or under, with a maximum of 2 adults and 2 children in each home.</p>
+      <a class="text-link" href="/stays/two-adjacent-apartments-title-v-rawai/">See the adjacent pair <Icon name="arrow" size={16}/></a>
+    </div>
   </section>
   <section class="container content-section two-columns">
-    <div class="rich-copy"><h2>Two homes, booked together</h2><p>The third booking option combines the same Bright and Cozy apartments. They are next door, with separate entrances, kitchens and bathrooms and no internal connecting door.</p><p>Both accommodate up to 4 adults and 4 children aged 14 or under, with a maximum of 2 adults and 2 children in each home. Both apartments must be available for every night of your stay.</p><a class="text-link" href="/stays/two-adjacent-apartments-title-v-rawai/">See the adjacent pair <Icon name="arrow" size={16}/></a></div>
-    <aside class="aside-note"><p class="eyebrow">YOUR DATES AT THE TITLE V</p><h3>Choose your stay.</h3><p>Compare the real photos, then check dates and send an enquiry. Our team confirms availability, price and terms.</p><a class="button" href="/book/">Check dates &amp; prices <Icon name="arrow" size={16}/></a></aside>
+    <div class="rich-copy">
+      <h2 id="compare-heading">Bright or Cozy?</h2>
+      <p>Both apartments are 37 m², on the second floor with elevator access. Each has a separate queen bedroom, a sofa bed in the living room and a dedicated desk. You can use the <a href="/residence/">shared pools, gardens, gym and coworking space</a> at The Title V.</p>
+      <table class="apartment-comparison" aria-labelledby="compare-heading">
+        <thead><tr><th scope="col">Space</th><th scope="col"><a href="/stays/bright-1br-rawai-beach/">Bright</a></th><th scope="col"><a href="/stays/cozy-1br-rawai-beach/">Cozy</a></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Lounge</th><td>Sunlit living room with a cream sofa and warm wood.</td><td>Grey sofa, wood floors and curtains at the sliding bedroom doors.</td></tr>
+          <tr><th scope="row">Balcony</th><td>Two wooden chairs and a small table overlooking greenery.</td><td>A round table and two chairs facing the gardens.</td></tr>
+          <tr><th scope="row">Kitchen</th><td>Electric hob, fridge, microwave, kettle and toaster.</td><td>Everything in Bright’s kitchen, plus an espresso machine.</td></tr>
+        </tbody>
+      </table>
+      <p>Each apartment sleeps up to 2 adults and 2 children aged 14 or under. Guests aged 15 or older count as adults. The base rate covers 2 guests per apartment. Each additional child costs ฿300 per night.</p>
+    </div>
+    <aside class="aside-note">
+      <p class="eyebrow">YOUR DATES AT THE TITLE V</p>
+      <h3>What will your stay cost?</h3>
+      <p>Check your dates for an estimate including cleaning. Metered water, electricity and the refundable deposit are separate. Our team confirms availability, price and terms when you enquire.</p>
+      <a class="button" href="/book/">Check dates &amp; prices <Icon name="arrow" size={16}/></a>
+      <a class="text-link" href="/rates/">Weekly &amp; monthly rates <Icon name="arrow" size={16}/></a>
+    </aside>
   </section>
 </Layout>
 <style>
-  .apartment-comparison{overflow-x:auto;margin-block:28px}
-  .apartment-comparison table{width:100%;min-width:550px;border-collapse:collapse;text-align:left}
-  .apartment-comparison th,.apartment-comparison td{padding:18px 24px 18px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:1rem}
+  .page-intro h1{text-wrap:balance}
+  .stay-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px 28px;margin-top:24px}
+  .pair-details{align-self:center;max-width:480px}
+  .aside-note .text-link{margin-top:12px}
+  .apartment-comparison{width:100%;margin-block:28px;border-collapse:collapse;text-align:left;table-layout:fixed;overflow-wrap:anywhere}
+  .apartment-comparison th,.apartment-comparison td{padding:16px 18px 16px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:1rem}
+  .apartment-comparison tr>:last-child{padding-right:0}
   .apartment-comparison thead th{font-family:var(--serif);font-size:30px;font-weight:400}
-  .apartment-comparison tbody th{width:18%;font-weight:500}
-  .apartment-comparison td{width:41%;color:var(--muted)}
+  .apartment-comparison thead th:first-child{width:22%}
+  .apartment-comparison tbody th{font-weight:500}
+  .apartment-comparison td{color:var(--muted)}
+  @media(max-width:640px){
+    .property-grid{grid-template-columns:minmax(0,1fr)}
+    .stay-links{flex-direction:column;align-items:flex-start}
+    .stay-links .button{width:100%}
+    .apartment-comparison th,.apartment-comparison td{padding:12px 8px 12px 0;line-height:1.5}
+    .apartment-comparison thead th{font-size:25px}
+    .apartment-comparison thead th:first-child{width:4.75rem}
+  }
 </style>

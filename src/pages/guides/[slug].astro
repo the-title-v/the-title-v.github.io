@@ -2,12 +2,14 @@
 import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
 import InternetSpeed from '../../components/InternetSpeed.astro';
+import MonthlyStay from '../../components/MonthlyStay.astro';
 import { guides } from '../../data/guides';
 import { images, properties } from '../../data/properties';
 export function getStaticPaths() { return guides.map(guide => ({ params: { slug: guide.slug }, props: { guide } })); }
 const { guide } = Astro.props;
 const isComparison = guide.category === 'comparison';
 const isListicle = guide.category === 'listicle';
+const isMonthly = guide.slug === 'long-stays-in-rawai';
 const related = guides.filter(item => guide.relatedGuides.includes(item.slug));
 const heading = guide.heading || guide.title;
 const description = guide.metaDescription || guide.summary;
@@ -15,10 +17,10 @@ const apartmentChoices = [
   { property: properties[0], label: 'Bright', photo: guide.hero.src === images.brightLiving.src ? images.brightBedroom : images.brightLiving, detail: 'Light-filled living space. A balcony overlooking greenery.' },
   { property: properties[1], label: 'Cozy', photo: guide.hero.src === images.cozyLiving.src ? images.cozyBedroom : images.cozyLiving, detail: 'Warm interiors. A garden-facing balcony for your morning coffee.' },
 ];
-const schema = { '@context': 'https://schema.org', '@type': 'Article', headline: heading, description, image: new URL(guide.hero.src, Astro.site).href, author: { '@type': 'Organization', name: 'The Title V', url: Astro.site?.href }, publisher: { '@type': 'Organization', name: 'The Title V' }, mainEntityOfPage: new URL(`/guides/${guide.slug}/`, Astro.site).href, inLanguage: 'en', ...(guide.updatedAt ? { dateModified: guide.updatedAt } : {}) };
+const schema = { '@context': 'https://schema.org', '@type': isMonthly ? 'WebPage' : 'Article', headline: heading, description, image: new URL(guide.hero.src, Astro.site).href, author: { '@type': 'Organization', name: 'The Title V', url: Astro.site?.href }, publisher: { '@type': 'Organization', name: 'The Title V' }, mainEntityOfPage: new URL(`/guides/${guide.slug}/`, Astro.site).href, inLanguage: 'en', ...(guide.updatedAt ? { dateModified: guide.updatedAt } : {}) };
 ---
 <Layout title={guide.title} seoTitle={guide.seoTitle} description={description} image={guide.hero.src} schema={schema}>
-  {isComparison ? <>
+  {(isComparison || isMonthly) && (
     <section class="comparison-hero" aria-labelledby="comparison-title">
       <img class="comparison-hero-image" src={guide.hero.src} width={guide.hero.width} height={guide.hero.height} alt={guide.hero.alt} fetchpriority="high"/>
       <div class="comparison-hero-shade" aria-hidden="true"></div>
@@ -27,11 +29,15 @@ const schema = { '@context': 'https://schema.org', '@type': 'Article', headline:
         <h1 id="comparison-title">{heading}</h1>
         <p class="comparison-lede">{guide.intro || guide.summary}</p>
         <div class="comparison-actions">
-          <a class="button button-light" href="/book/">Check dates <Icon name="arrow" size={17}/></a>
-          <a class="comparison-apartments-link" href="#choose-your-apartment">See apartments</a>
+          <a class="button button-light" href="/book/">{isMonthly ? 'Check dates & price' : 'Check dates'} <Icon name="arrow" size={17}/></a>
+          {isMonthly
+            ? <a class="comparison-apartments-link" href="#monthly-prices">See monthly prices</a>
+            : <a class="comparison-apartments-link" href="#choose-your-apartment">See apartments</a>}
         </div>
       </div>
     </section>
+  )}
+  {isMonthly ? <MonthlyStay guide={guide} apartments={apartmentChoices}/> : isComparison ? <>
     <article class="comparison-story container" aria-label={guide.title}>
       {guide.sections.map((section, index) => <section class="comparison-benefit" id={`part-${index}`}>
         <h2>{section.heading}</h2>

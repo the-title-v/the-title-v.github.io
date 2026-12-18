@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { properties } from '../data/properties';
+import { localizedPages } from '../lib/routes';
 import { guides } from '../data/guides';
 import { site as propertySite } from '../data/site';
 
@@ -39,6 +40,10 @@ Only Bright and Cozy at The Title V in Rawai are available through this site. Th
 
 - [Rawai guide directory](${new URL('/guides/', site).href}): Browse local transport, food, family stays and rental comparisons.
 ${guides.map(guide => `- [${guide.title}](${new URL(`/guides/${guide.slug}/`, site).href}): ${guide.summary}`).join('\n')}
+
+## На русском языке
+
+${localizedPages.map(page => `- [${page.label}](${new URL(page.ru, site).href})`).join('\n')}
 
 ## Practical information
 
